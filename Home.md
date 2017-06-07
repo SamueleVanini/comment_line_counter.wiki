@@ -2,7 +2,7 @@
    
 ## Installazione
 Per eseguire l'installazione sul proprio computer scaricare la cartella in formato zip sul proprio computer o digitare dalla bash di git `git clone https://github.com/SamueleVanini/comment_line_counter`.
-Successivamente dovrete aggiungere la cartella Script contenente il file Comment_Count.bat nel vostro path di sistema.
+Successivamente dovrete aggiungere la cartella script_batch contenente il file Comments_Count.bat nel vostro path di sistema.
     
 ## Utilizzo
 Per l'utilizzo sarà necessario copiare il file pre-commit contenuto nella cartella script_hook nella cartella nascosta .git/hook dentro la directory del vostro progetto.
