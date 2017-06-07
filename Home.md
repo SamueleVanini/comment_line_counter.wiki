@@ -1,7 +1,8 @@
 # Benvenuti alla wiki di comment_line_counter
    
 ## Installazione
-Per eseguire l'installazione sul proprio computer scaricare la cartella in formato zip sul proprio computer o digitare dalla bash di git `git clone https://github.com/SamueleVanini/comment_line_counter`.
+Per eseguire l'installazione sul proprio computer scaricare la cartella in formato zip sul proprio computer o scrivendo
+`git clone https://github.com/SamueleVanini/comment_line_counter` sulla bash di git.
 Successivamente dovrete aggiungere la cartella script_batch contenente il file Comments_Count.bat nel vostro path di sistema.
     
 ## Utilizzo
